@@ -1,0 +1,23 @@
+artifact_path: /Users/raghuvar/Desktop/vsc/mlflow-course-app/mlruns/2/models/m-a9fcd6ce05ee4ecda9f6c826789f86ce/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.11.4
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.5.1
+    skops_trusted_types: null
+mlflow_version: 3.13.0
+model_id: m-a9fcd6ce05ee4ecda9f6c826789f86ce
+model_size_bytes: 762
+model_uuid: m-a9fcd6ce05ee4ecda9f6c826789f86ce
+prompts: null
+run_id: 2b72118cf4f74039a2e505d565a88e42
+utc_time_created: '2026-06-07 08:24:09.743341'

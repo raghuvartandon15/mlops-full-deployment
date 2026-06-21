@@ -1,0 +1,3 @@
+aws-model-api-serving/__pycache__
+model-serving-with-fastapi/__pycache__
+s3-model-api-serving/.env
